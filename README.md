@@ -11,7 +11,7 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahsannawaz2000@gmail.com)
 [![Upwork](https://img.shields.io/badge/Upwork-108A00?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0110eb49d43b69795a)
 
-**4+ years in production DevOps · Kubernetes operations across 100+ nodes · AWS, Azure & GCP**
+**5+ years in production DevOps · Kubernetes operations across 100+ nodes · AWS, Azure & GCP**
 
 </div>
 
